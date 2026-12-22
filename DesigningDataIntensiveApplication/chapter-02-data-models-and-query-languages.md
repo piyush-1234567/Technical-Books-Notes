@@ -119,3 +119,11 @@ The network model supports flexible relationships but has inflexible querying.
 - New indexes can be added without modifying existing queries.
 - Makes application development and adding new features easier.
 - A general-purpose query optimizer benefits all applications.
+
+### Comparison to Document Databases
+
+- Document databases store related data inside parent documents (nesting).
+- Relational databases store related data in separate tables.
+- Both use IDs to represent many-to-one and many-to-many relationships.
+- SQL uses **foreign keys**, while document databases use **document references**.
+- Both resolve references at read time, unlike CODASYL, which linked records at insert time.
