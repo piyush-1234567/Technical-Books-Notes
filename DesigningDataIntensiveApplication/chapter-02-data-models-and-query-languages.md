@@ -109,3 +109,13 @@ Modern document databases face relationship challenges similar to those encounte
 
 ### Key Takeaway
 The network model supports flexible relationships but has inflexible querying.
+
+
+### The Relational Model
+
+- Stores data in tables (relations) containing rows (tuples).
+- Allows flexible querying without complex access paths.
+- Query optimizer automatically selects execution order and indexes.
+- New indexes can be added without modifying existing queries.
+- Makes application development and adding new features easier.
+- A general-purpose query optimizer benefits all applications.
