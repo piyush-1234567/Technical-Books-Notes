@@ -127,3 +127,18 @@ The network model supports flexible relationships but has inflexible querying.
 - Both use IDs to represent many-to-one and many-to-many relationships.
 - SQL uses **foreign keys**, while document databases use **document references**.
 - Both resolve references at read time, unlike CODASYL, which linked records at insert time.
+### Relational vs. Document Databases Today
+
+- Document databases offer flexible schemas, nested data, and better data locality.
+- Relational databases provide better support for joins and complex relationships.
+- The choice depends on the application's data model.
+
+### Which Data Model Leads to Simpler Application Code?
+
+- Document databases work well for tree-like, one-to-many relationships.
+- Shredding splits document-like data into multiple relational tables.
+- Deep nesting makes accessing individual items difficult.
+- Denormalization reduces joins but makes data consistency harder.
+- Application-level joins increase complexity and may reduce performance.
+- Relational databases suit many-to-many relationships.
+- Graph databases are natural for highly interconnected data.
