@@ -86,3 +86,14 @@ One user can have multiple jobs or education records.
 ## Key Takeaway
 
 Choose a data model according to the application's requirements and access patterns, rather than assuming one database is always better.
+
+
+## Are Document Databases Repeating History?
+
+- **Hierarchical model (IBM IMS):** Stored data in a tree structure, similar to modern document databases.
+- Supported one-to-many relationships but struggled with many-to-many relationships and joins.
+- Developers had to duplicate data (denormalization) or manually resolve references.
+- **Relational and network models** emerged to overcome these limitations.
+
+### Key Takeaway
+Modern document databases face relationship challenges similar to those encountered in the 1960s.
