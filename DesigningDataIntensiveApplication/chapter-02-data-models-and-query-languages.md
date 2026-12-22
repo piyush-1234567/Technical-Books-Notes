@@ -1,0 +1,88 @@
+# Chapter 2: Data Models and Query Languages
+
+**Book:** Designing Data-Intensive Applications (DDIA)
+
+## 1. Data Models
+
+- Define how data is structured, stored and queried.
+- Influence application design and problem-solving.
+- Each abstraction layer hides the complexity of the layer below.
+
+### Data Model Layers
+
+- Real World → Objects and APIs
+- Application → JSON, Relational or Graph
+- Database → Bytes
+- Hardware → Electrical signals
+
+## 2. Relational Model (SQL)
+
+- Introduced by Edgar Codd in 1970.
+- Organizes data into tables, rows and columns.
+- Uses foreign keys to establish relationships.
+- Suitable for structured and interconnected data.
+
+## 3. NoSQL
+
+### Reasons for Adoption
+
+- Greater scalability.
+- High write throughput.
+- Flexible schemas.
+- Specialized query operations.
+- Open-source alternatives.
+
+### Polyglot Persistence
+
+Using different types of databases according to application requirements.
+
+## 4. Object-Relational Impedance Mismatch
+
+- Application code uses objects.
+- Relational databases use tables, rows and columns.
+- Translation between these models creates complexity.
+- ORM frameworks reduce boilerplate but cannot completely eliminate the mismatch.
+
+**Examples:** Hibernate, SQLAlchemy.
+
+## 5. Document Model
+
+- Stores related information together as a JSON-like document.
+- Supports nested, tree-like structures.
+- Provides better data locality.
+- Reduces the need for multiple queries and joins.
+
+**Examples:** MongoDB, CouchDB.
+
+## 6. Relationships
+
+### One-to-Many
+
+One user can have multiple jobs or education records.
+
+- **Relational Model:** Separate tables using foreign keys.
+- **Document Model:** Embedded arrays within a document.
+
+### Many-to-One and Many-to-Many
+
+- IDs can reference shared entities.
+- Reduces unnecessary data duplication.
+
+## 7. Normalization
+
+- Reduces data duplication.
+- Stores shared information in one place.
+- Prevents inconsistent updates.
+- Improves maintainability.
+
+## 8. Why Use IDs Instead of Plain Text?
+
+- Avoids duplication.
+- Maintains consistency.
+- Simplifies updates.
+- Improves standardized searching.
+- IDs remain unchanged even when associated information changes.
+
+## Key Takeaway
+
+Choose a data model according to the application's requirements and access patterns, rather than assuming one database is always better.
