@@ -97,3 +97,15 @@ Choose a data model according to the application's requirements and access patte
 
 ### Key Takeaway
 Modern document databases face relationship challenges similar to those encountered in the 1960s.
+
+
+## Network Model (CODASYL)
+
+- Extends the hierarchical model by allowing multiple parents.
+- Supports many-to-one and many-to-many relationships.
+- Uses pointers and predefined access paths to retrieve records.
+- Efficient on limited hardware but difficult to query and maintain.
+- Changing access paths requires rewriting application code.
+
+### Key Takeaway
+The network model supports flexible relationships but has inflexible querying.
