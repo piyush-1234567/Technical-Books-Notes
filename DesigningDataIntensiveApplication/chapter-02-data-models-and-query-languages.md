@@ -142,3 +142,26 @@ The network model supports flexible relationships but has inflexible querying.
 - Application-level joins increase complexity and may reduce performance.
 - Relational databases suit many-to-many relationships.
 - Graph databases are natural for highly interconnected data.
+
+## Schema Flexibility in the Document Model
+
+- **Schema-on-read:** Structure is interpreted when data is read.
+- **Schema-on-write:** Structure is enforced when data is written.
+- **Schemaless:** Documents can have different fields, but application code still assumes an implicit schema.
+- **Schema evolution:** Document databases allow new fields without immediately migrating existing documents.
+- Schema-on-read resembles dynamic typing, while schema-on-write resembles static typing.
+
+### Advantages of Schema-on-read
+- Flexible for heterogeneous data.
+- Handles changing external data.
+- Reduces immediate migration requirements.
+
+### Advantages of Schema-on-write
+- Ensures data consistency.
+- Enforces predictable structure.
+- Simplifies data validation.
+
+### Key Takeaway
+Neither approach is universally better. The choice depends on application requirements and data structure.
+
+
