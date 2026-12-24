@@ -164,4 +164,106 @@ The network model supports flexible relationships but has inflexible querying.
 ### Key Takeaway
 Neither approach is universally better. The choice depends on application requirements and data structure.
 
+## Data Locality for Queries
 
+- **Data locality:** Related data is stored together in a single document.
+- **Advantage:** Faster retrieval of entire documents with fewer index lookups and disk seeks.
+- **Disadvantage:** Retrieving small portions of large documents can be inefficient.
+- **Updates:** Modifying a document may require rewriting the entire document.
+- **Best practice:** Keep documents small and avoid frequent size-increasing updates.
+- **Other models:** Relational and column-family databases can also support data locality.
+## Convergence of Document and Relational Databases
+
+- **Relational databases:** Support XML and JSON for indexing, querying, and modifying documents.
+- **Document databases:** Support relational features such as joins and references.
+- **Hybrid databases:** Combine document flexibility with relational querying capabilities.
+
+### Key Takeaway
+Both database models complement each other, and combining their strengths provides greater flexibility.
+
+## Query Languages for Data
+
+- **Imperative:** Specifies how to retrieve data step by step (e.g., JavaScript loops).
+- **Declarative:** Specifies what data is required, not how to retrieve it (e.g., SQL).
+- **Query optimizer:** Determines the most efficient execution method using indexes and joins.
+- **Ordering:** SQL does not guarantee result order without `ORDER BY`.
+
+### Advantages of Declarative Languages
+- Shorter and easier to understand.
+- Automatic performance optimization.
+- Hides implementation details.
+- Easier parallel execution across multiple cores and machines.
+
+### Key Takeaway
+Imperative focuses on **how**, while declarative focuses on **what**.
+
+## Declarative Queries on the Web
+
+- **Declarative approach:** CSS and XSL specify which elements to style without defining how.
+- **Imperative approach:** JavaScript manually traverses and modifies DOM elements.
+- **Automatic updates:** CSS automatically removes styles when the matching condition changes.
+- **Performance:** Browsers can optimize declarative rules without changing application code.
+- **Readability:** Declarative code is shorter, simpler, and more maintainable.
+
+### Key Takeaway
+Declarative approaches focus on **what to achieve**, while imperative approaches specify **how to achieve it**.
+
+## MapReduce Querying
+
+- **MapReduce:** A programming model for processing large datasets across multiple machines.
+- **Map:** Processes each document and emits key-value pairs.
+- **Reduce:** Combines values belonging to the same key.
+- **Pure functions:** Have no side effects, allowing safe parallel execution and retries.
+- **Limitation:** More complex to write and optimize than declarative queries.
+- **Aggregation pipeline:** MongoDB’s declarative alternative to MapReduce, similar to SQL.
+
+### Key Takeaway
+MapReduce enables distributed data processing, but declarative queries are generally easier to write and optimize.
+
+## Graph-like Data Models
+
+- **Graph model:** Suitable for complex many-to-many relationships.
+- **Vertices (nodes):** Represent entities such as people, cities, or web pages.
+- **Edges:** Represent relationships between vertices.
+- **Property graph:** Vertices and edges contain unique IDs and key-value properties.
+- **Graph traversal:** Allows efficient exploration of incoming and outgoing relationships.
+- **Flexibility:** New entities and relationships can easily be added.
+- **Applications:** Social networks, recommendation systems, road networks and web graphs.
+- **Query languages:** Cypher, SPARQL, Datalog and Gremlin.
+
+### Key Takeaway
+Graph databases are particularly useful when relationships between data are as important as the data itself.
+
+## The Cypher Query Language
+
+- **Cypher:** A declarative query language designed for Neo4j property graphs.
+- **CREATE:** Creates nodes and relationships.
+- **MATCH:** Finds specific patterns in a graph.
+- **RETURN:** Returns the requested data.
+- **Arrow notation:** `-[:WITHIN]->` represents a directed relationship.
+- **Variable-length paths:** `*0..` traverses zero or more relationships.
+- **Query optimizer:** Automatically selects an efficient execution strategy.
+
+### Key Takeaway
+Cypher specifies **what graph pattern to find**, while the database determines **how to find it**.
+
+## Graph Queries in SQL
+
+- **Graph in SQL:** Graph data can be stored and queried using relational tables.
+- **Limitation:** Variable-length graph traversal requires complex SQL queries.
+- **Recursive CTE:** `WITH RECURSIVE` enables traversal across multiple relationships.
+- **Cypher:** Handles graph traversal more concisely than SQL.
+- **Joins:** SQL requires multiple joins to find related nodes.
+
+### Key Takeaway
+Choose the data model based on application requirements. Graph databases are more natural for complex relationships.
+
+## Graph Databases Compared to the Network Model
+
+- **Schema flexibility:** CODASYL restricts relationships; graph databases allow any node to connect to another.
+- **Data access:** CODASYL requires predefined access paths; graph databases support direct access through IDs and indexes.
+- **Ordering:** CODASYL maintains ordered records; graph databases have no inherent ordering.
+- **Query language:** CODASYL uses imperative queries, while graph databases also support declarative languages like Cypher and SPARQL.
+
+### Key Takeaway
+Graph databases offer greater flexibility, easier querying, and adaptability compared to the network model.
