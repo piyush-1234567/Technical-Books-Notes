@@ -879,3 +879,131 @@ $$
 | Σ 1/k | Θ(log n) |
 | Σ log k | Θ(n log n) |
 | Σ kᵖ (p ≥ 0) | Θ(nᵖ⁺¹) |
+
+
+
+## 1.24 Master Theorem for Subtract and Conquer Recurrences
+
+### General Form
+
+$$
+T(n)=aT(n-b)+f(n)
+$$
+
+Where:
+
+- a = Number of recursive subproblems.
+- b = Reduction in problem size.
+- f(n) = Additional work.
+- f(n) = O(n^k).
+- a > 0, b > 0, k ≥ 0.
+
+### Cases
+
+| Condition | Time Complexity |
+|---|---|
+| a < 1 | O(n^k) |
+| a = 1 | O(n^(k+1)) |
+| a > 1 | O(n^k · a^(n/b)) |
+
+### Example
+
+$$
+T(n)=T(n-1)+n
+$$
+
+- a = 1
+- b = 1
+- k = 1
+
+Therefore:
+
+$$
+T(n)=O(n^2)
+$$
+
+---
+
+## 1.25 Variant of Subtraction and Conquer Master Theorem
+
+### General Form
+
+$$
+T(n)=T(\alpha n)+T((1-\alpha)n)+\beta n
+$$
+
+Where:
+
+- 0 < α < 1
+- β > 0
+- α and β are constants.
+
+### Result
+
+$$
+T(n)=O(n\log n)
+$$
+
+This applies to divide-and-conquer algorithms that split problems into unequal, constant proportions.
+
+---
+
+## 1.26 Method of Guessing and Confirming
+
+Also known as the **Substitution Method**.
+
+Used when a recurrence cannot be directly solved using the Master Theorem.
+
+### Steps
+
+1. Guess the time complexity.
+2. Assume the guess is true for smaller inputs.
+3. Substitute into the recurrence.
+4. Prove the result using mathematical induction.
+5. Refine the guess if the proof fails.
+
+### Example
+
+$$
+T(n)=\sqrt{n}T(\sqrt{n})+n
+$$
+
+Guess:
+
+$$
+T(n)=O(n\log\log n)
+$$
+
+Then verify the guess using induction.
+
+---
+
+## 1.27 Amortized Analysis
+
+Amortized analysis determines the average cost per operation over a sequence of operations.
+
+It guarantees a bound on the total cost without assuming any particular input distribution.
+
+### Key Idea
+
+- Most operations are inexpensive.
+- Some operations are expensive but occur rarely.
+- The expensive operations are spread across the entire sequence.
+
+### Example: Dynamic Array
+
+- Normal insertion: O(1)
+- Resizing insertion: O(n)
+- Amortized insertion: O(1)
+
+### Amortized vs. Average Case
+
+| Amortized Analysis | Average-Case Analysis |
+|---|---|
+| Analyzes a sequence of operations | Analyzes expected cost |
+| No input distribution required | Requires a probability distribution |
+| Guarantees a bound over the sequence | Gives an expected running time |
+
+### Key Takeaway
+
+Amortized analysis does not guarantee that every individual operation is cheap.
