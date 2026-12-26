@@ -1,0 +1,305 @@
+# Big-O Notation – Solved Examples
+
+## Definition
+
+A function f(n) is O(g(n)) if there exist constants c > 0 and n₀ ≥ 1 such that:
+
+$$
+0 \leq f(n) \leq c \cdot g(n)
+$$
+
+For every n ≥ n₀.
+
+---
+
+## Example 1
+
+**Find the upper bound of:**
+
+$$
+f(n)=3n+8
+$$
+
+### Solution
+
+The highest-degree term is n.
+
+Assume:
+
+$$
+f(n)=O(n)
+$$
+
+According to the definition:
+
+$$
+3n+8 \leq cn
+$$
+
+Choose c = 4.
+
+$$
+3n+8 \leq 4n
+$$
+
+$$
+8 \leq n
+$$
+
+Therefore, the inequality holds for all n ≥ 8.
+
+### Final Answer
+
+$$
+\boxed{f(n)=O(n)}
+$$
+
+- c = 4
+- n₀ = 8
+
+---
+
+## Example 2
+
+**Find the upper bound of:**
+
+$$
+f(n)=n^2+1
+$$
+
+### Solution
+
+The highest-degree term is n².
+
+Assume:
+
+$$
+f(n)=O(n^2)
+$$
+
+Choose c = 2.
+
+$$
+n^2+1 \leq 2n^2
+$$
+
+$$
+1 \leq n^2
+$$
+
+Therefore, the inequality holds for all n ≥ 1.
+
+### Final Answer
+
+$$
+\boxed{f(n)=O(n^2)}
+$$
+
+- c = 2
+- n₀ = 1
+
+---
+
+## Example 3
+
+**Find the upper bound of:**
+
+$$
+f(n)=n^4+100n^2+50
+$$
+
+### Solution
+
+The highest-degree term is n⁴.
+
+Assume:
+
+$$
+f(n)=O(n^4)
+$$
+
+Choose c = 2.
+
+$$
+n^4+100n^2+50 \leq 2n^4
+$$
+
+Rearranging:
+
+$$
+100n^2+50 \leq n^4
+$$
+
+For n ≥ 11:
+
+$$
+100(11)^2+50 \leq 11^4
+$$
+
+$$
+12150 \leq 14641
+$$
+
+For all n ≥ 11, we have n² ≥ 121, so:
+
+$$
+100n^2+50 \leq 101n^2 \leq n^4
+$$
+
+Hence, the inequality holds for every n ≥ 11.
+
+### Final Answer
+
+$$
+\boxed{f(n)=O(n^4)}
+$$
+
+- c = 2
+- n₀ = 11
+
+---
+
+## Example 4
+
+**Find the upper bound of:**
+
+$$
+f(n)=2n^3-2n^2
+$$
+
+### Solution
+
+The highest-degree term is n³.
+
+Assume:
+
+$$
+f(n)=O(n^3)
+$$
+
+Since we are subtracting a non-negative term:
+
+$$
+2n^3-2n^2 \leq 2n^3
+$$
+
+Also, for n ≥ 1:
+
+$$
+2n^3-2n^2=2n^2(n-1)\geq0
+$$
+
+Therefore, we can choose c = 2.
+
+### Final Answer
+
+$$
+\boxed{f(n)=O(n^3)}
+$$
+
+- c = 2
+- n₀ = 1
+
+---
+
+## Example 5
+
+**Find the upper bound of:**
+
+$$
+f(n)=n
+$$
+
+### Solution
+
+Assume:
+
+$$
+f(n)=O(n)
+$$
+
+According to the definition:
+
+$$
+n \leq cn
+$$
+
+Choose c = 1.
+
+$$
+n \leq 1\cdot n
+$$
+
+The inequality holds for all n ≥ 1.
+
+### Final Answer
+
+$$
+\boxed{f(n)=O(n)}
+$$
+
+- c = 1
+- n₀ = 1
+
+---
+
+## Example 6
+
+**Find the upper bound of:**
+
+$$
+f(n)=410
+$$
+
+### Solution
+
+Since 410 is a constant, its growth does not depend on n.
+
+Assume:
+
+$$
+f(n)=O(1)
+$$
+
+Choose c = 410.
+
+$$
+410 \leq 410\cdot1
+$$
+
+The inequality holds for all n ≥ 1.
+
+### Final Answer
+
+$$
+\boxed{f(n)=O(1)}
+$$
+
+- c = 410
+- n₀ = 1
+
+---
+
+## Summary
+
+| Example | Function | Big-O | c | n₀ |
+|---------|----------|-------|---|----|
+| 1 | 3n + 8 | O(n) | 4 | 8 |
+| 2 | n² + 1 | O(n²) | 2 | 1 |
+| 3 | n⁴ + 100n² + 50 | O(n⁴) | 2 | 11 |
+| 4 | 2n³ − 2n² | O(n³) | 2 | 1 |
+| 5 | n | O(n) | 1 | 1 |
+| 6 | 410 | O(1) | 410 | 1 |
+
+---
+
+## Key Takeaways
+
+- Identify the highest-degree term.
+- Choose a suitable constant c.
+- Solve the inequality to find n₀.
+- Ensure the inequality holds for every n ≥ n₀.
+- Different combinations of c and n₀ can be valid.
+- Constants are not necessarily unique.
+- Subtracting a non-negative term makes finding an upper bound easier.
+```
