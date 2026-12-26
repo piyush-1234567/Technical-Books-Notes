@@ -302,7 +302,7 @@ $$
 - Different combinations of c and n₀ can be valid.
 - Constants are not necessarily unique.
 - Subtracting a non-negative term makes finding an upper bound easier.
-```
+
 
 
 # Omega (Ω) Notation – Solved Examples
