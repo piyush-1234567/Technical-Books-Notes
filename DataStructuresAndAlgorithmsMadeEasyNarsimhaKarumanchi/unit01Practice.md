@@ -303,3 +303,161 @@ $$
 - Constants are not necessarily unique.
 - Subtracting a non-negative term makes finding an upper bound easier.
 ```
+
+
+# Omega (Ω) Notation – Solved Examples
+
+## Definition
+
+Omega notation represents the asymptotic lower bound of a function.
+
+A function f(n) = Ω(g(n)) if there exist positive constants c and n₀ such that:
+
+$$
+0 \leq c \cdot g(n) \leq f(n)
+$$
+
+For every n ≥ n₀.
+
+---
+
+## Example 1
+
+**Find the lower bound for:**
+
+$$
+f(n)=5n^2
+$$
+
+### Solution
+
+Assume:
+
+$$
+f(n)=\Omega(n^2)
+$$
+
+According to the definition:
+
+$$
+0 \leq cn^2 \leq 5n^2
+$$
+
+Dividing both sides by n²:
+
+$$
+c \leq 5
+$$
+
+Choose c = 5.
+
+$$
+5n^2 \leq 5n^2
+$$
+
+The inequality holds for every n ≥ 1.
+
+### Final Answer
+
+$$
+\boxed{5n^2=\Omega(n^2)}
+$$
+
+- c = 5
+- n₀ = 1
+
+---
+
+## Example 2
+
+**Prove that:**
+
+$$
+f(n)=100n+5 \neq \Omega(n^2)
+$$
+
+### Solution
+
+Assume that:
+
+$$
+100n+5=\Omega(n^2)
+$$
+
+According to the definition:
+
+$$
+0 \leq cn^2 \leq 100n+5
+$$
+
+For n ≥ 1:
+
+$$
+100n+5 \leq 105n
+$$
+
+Therefore:
+
+$$
+cn^2 \leq 105n
+$$
+
+Dividing both sides by n:
+
+$$
+cn \leq 105
+$$
+
+$$
+n \leq \frac{105}{c}
+$$
+
+### Contradiction
+
+Since c is a positive constant, n cannot remain smaller than a fixed constant for all sufficiently large n.
+
+Therefore, no valid c and n₀ exist.
+
+### Final Answer
+
+$$
+\boxed{100n+5 \notin \Omega(n^2)}
+$$
+
+---
+
+## Example 3
+
+**Find the tight bounds:**
+
+### Case 1
+
+$$
+f(n)=2n
+$$
+
+Since constant factors are ignored asymptotically:
+
+$$
+\boxed{2n=\Theta(n)}
+$$
+
+### Case 2
+
+$$
+f(n)=n^3
+$$
+
+$$
+\boxed{n^3=\Theta(n^3)}
+$$
+
+---
+
+## Key Takeaways
+
+- Omega (Ω) represents the lower bound.
+- Choose a suitable positive constant c.
+- The inequality must hold for every n ≥ n₀.
+- To disprove Omega, show that no valid constants exist.
+- Lower-order terms and constant factors do not change asymptotic growth.
