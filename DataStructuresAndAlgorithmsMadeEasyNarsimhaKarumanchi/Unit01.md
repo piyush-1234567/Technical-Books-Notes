@@ -468,3 +468,251 @@ $$
 | O | Big-O | Upper |
 | Ω | Omega | Lower |
 | Θ | Theta | Tight |
+
+
+## 1.17 Important Notes
+
+- Best, average and worst cases can each be analysed using O, Ω and Θ.
+- **O:** Asymptotic upper bound.
+- **Ω:** Asymptotic lower bound.
+- **Θ:** Asymptotically tight bound.
+- If upper and lower bounds have the same growth rate, we can use Θ.
+- We generally focus on the upper bound when analysing algorithms.
+
+**Remember:** Θ does not specifically represent average-case complexity.
+
+---
+
+## 1.18 Why Is It Called Asymptotic Analysis?
+
+Asymptotic analysis studies the growth rate of a function as the input size approaches infinity.
+
+We use another function g(n) to bound the growth of f(n) for sufficiently large values of n.
+
+$$
+n \rightarrow \infty
+$$
+
+It focuses on growth rates rather than exact running time.
+
+---
+
+## 1.19 Guidelines for Asymptotic Analysis
+
+### 1. Loops
+
+Multiply the number of iterations by the time taken per iteration.
+
+```cpp
+for (int i = 0; i < n; i++) {
+    // O(1) work
+}
+```
+
+$$
+T(n)=c \cdot n=O(n)
+$$
+
+### 2. Nested Loops
+
+For independent nested loops, multiply their iteration counts.
+
+```cpp
+for (int i = 0; i < n; i++) {
+    for (int j = 0; j < n; j++) {
+        // O(1) work
+    }
+}
+```
+
+$$
+T(n)=c \cdot n \cdot n=O(n^2)
+$$
+
+### 3. Consecutive Statements
+
+Add the time complexities and keep the dominant term.
+
+$$
+T(n)=O(1)+O(n)+O(n^2)=O(n^2)
+$$
+
+### 4. If-Else Statements
+
+For worst-case analysis, consider the condition and the more expensive branch.
+
+$$
+T(n)=T_{condition}+\max(T_{if},T_{else})
+$$
+
+### 5. Logarithmic Complexity
+
+When each iteration reduces the problem size by a constant fraction, the complexity is O(log n), assuming constant work per iteration.
+
+```cpp
+for (int i = 1; i < n; i *= 2) {
+    // O(1) work
+}
+```
+
+Values of i:
+
+$$
+1,2,4,8,16,\ldots
+$$
+
+After k doublings:
+
+$$
+2^k \geq n
+$$
+
+$$
+k=\lceil\log_2 n\rceil
+$$
+
+Therefore:
+
+$$
+T(n)=O(\log n)
+$$
+
+**Example:** Binary search.
+
+---
+
+## 1.20 Properties of Asymptotic Notations
+
+### 1. Transitivity
+
+$$
+f(n)=\Theta(g(n))
+$$
+
+$$
+g(n)=\Theta(h(n))
+$$
+
+Then:
+
+$$
+f(n)=\Theta(h(n))
+$$
+
+Also valid for O and Ω.
+
+### 2. Reflexivity
+
+$$
+f(n)=\Theta(f(n))
+$$
+
+Also valid for O and Ω.
+
+### 3. Symmetry
+
+$$
+f(n)=\Theta(g(n))
+$$
+
+If and only if:
+
+$$
+g(n)=\Theta(f(n))
+$$
+
+### 4. Transpose Symmetry
+
+$$
+f(n)=O(g(n))
+$$
+
+If and only if:
+
+$$
+g(n)=\Omega(f(n))
+$$
+
+### 5. Constant Factor Rule
+
+For any constant k > 0:
+
+$$
+O(kg(n))=O(g(n))
+$$
+
+### 6. Addition Rule
+
+If f₁(n) = O(g₁(n)) and f₂(n) = O(g₂(n)), then:
+
+$$
+f_1(n)+f_2(n)=O(\max(g_1(n),g_2(n)))
+$$
+
+### 7. Multiplication Rule
+
+If f₁(n) = O(g₁(n)) and f₂(n) = O(g₂(n)), then:
+
+$$
+f_1(n)f_2(n)=O(g_1(n)g_2(n))
+$$
+
+---
+
+## 1.21 Commonly Used Logarithms and Summations
+
+Important topics:
+
+- Logarithmic identities
+- Arithmetic series
+- Geometric series
+- Harmonic series
+- Other summation formulas
+
+---
+
+## 1.22 Master Theorem
+
+The Master Theorem determines the time complexity of suitable divide-and-conquer recurrences.
+
+### General Form
+
+$$
+T(n)=aT(n/b)+f(n)
+$$
+
+Where:
+
+- **a:** Number of subproblems.
+- **b:** Factor by which the input size is reduced.
+- **f(n):** Additional work outside recursive calls.
+
+### Example: Merge Sort
+
+$$
+T(n)=2T(n/2)+O(n)
+$$
+
+- a = 2
+- b = 2
+- Additional work = O(n)
+
+Result:
+
+$$
+T(n)=\Theta(n\log n)
+$$
+
+### Main Cases
+
+For the standard form where f(n) = Θ(nᵏ):
+
+| Condition | Time Complexity |
+|---|---|
+| a > bᵏ | Θ(n^(log_b a)) |
+| a = bᵏ | Θ(nᵏ log n) |
+| a < bᵏ | Θ(nᵏ) |
+
+The book also discusses an extended version involving logarithmic factors.
+
+**Note:** The complete extended theorem formulas are missing from the provided text.
