@@ -129,3 +129,98 @@ Multiple interrupt handlers are associated with a single interrupt-vector entry 
 ---
 
 **Key Concepts:** Kernel, Resource Allocation, Device Controller, Device Driver, Interrupt Vector, ISR, Interrupt Chaining, Interrupt Priority.
+
+
+## 1.2.2 Storage Structure
+
+### Main Memory (RAM)
+
+- CPU executes instructions loaded into main memory.
+- RAM is volatile; data is lost when power is removed.
+- DRAM is commonly used as main memory.
+
+### Bootstrap Program
+
+- First program executed when the computer starts.
+- Loads the operating system into memory.
+- Stored in nonvolatile memory such as EEPROM.
+
+### Storage Units
+
+| Unit | Size |
+|---|---|
+| Bit | 0 or 1 |
+| Byte | 8 bits |
+| Word | Architecture-dependent native data unit |
+| KB | 1,024 bytes |
+| MB | 1,024² bytes |
+| GB | 1,024³ bytes |
+| TB | 1,024⁴ bytes |
+| PB | 1,024⁵ bytes |
+
+### Memory Instructions
+
+- **Load:** Transfers data from memory to CPU registers.
+- **Store:** Transfers data from CPU registers to memory.
+- **Program Counter (PC):** Holds the address of the next instruction.
+
+### Instruction Execution Cycle
+
+```text
+Fetch → Decode → Execute → Store
+```
+
+### Secondary Storage
+
+- Provides permanent, nonvolatile storage.
+- Stores programs and data when not in use.
+- Slower but larger than main memory.
+- Examples: HDD, SSD and flash memory.
+
+### Tertiary Storage
+
+- Used for backups and long-term storage.
+- Large capacity but slower access.
+- Examples: Magnetic tapes and optical disks.
+
+### Storage Hierarchy
+
+```text
+       Registers
+           ↓
+         Cache
+           ↓
+     Main Memory (RAM)
+           ↓
+       SSD / NVM
+           ↓
+          HDD
+           ↓
+      Optical Disk
+           ↓
+     Magnetic Tapes
+```
+
+- Moving upward: Faster, smaller, more expensive per byte.
+- Moving downward: Slower, larger, cheaper per byte.
+
+### Volatile vs. Nonvolatile Storage
+
+| Volatile | Nonvolatile |
+|---|---|
+| Loses data without power | Retains data without power |
+| Registers, cache, RAM | SSD, HDD, flash memory |
+
+### Nonvolatile Storage (NVS)
+
+- **Mechanical Storage:** HDD, optical disks, magnetic tapes.
+- **Electrical Storage (NVM):** SSD, flash memory, FRAM, NRAM.
+
+### Cache Memory
+
+- High-speed storage used to reduce access time.
+- Bridges the speed gap between faster and slower components.
+
+### Key Takeaway
+
+Storage hierarchy balances speed, capacity, cost, and volatility.
