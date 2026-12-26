@@ -671,21 +671,64 @@ Important topics:
 
 ---
 
-## 1.22 Master Theorem
+## 1.22 Master Theorem for Divide and Conquer Recurrences
 
-The Master Theorem determines the time complexity of suitable divide-and-conquer recurrences.
+The Master Theorem determines the running time of divide-and-conquer algorithms without fully solving their recurrence relations.
 
 ### General Form
 
 $$
-T(n)=aT(n/b)+f(n)
+T(n)=aT\left(\frac{n}{b}\right)+\Theta(n^k\log^p n)
 $$
 
 Where:
 
 - **a:** Number of subproblems.
-- **b:** Factor by which the input size is reduced.
-- **f(n):** Additional work outside recursive calls.
+- **b:** Factor by which the problem size is reduced.
+- **k:** Polynomial exponent of additional work.
+- **p:** Logarithmic exponent of additional work.
+
+Conditions: a ≥ 1, b > 1, k ≥ 0, and p is a real number.
+
+### Case 1: a > b^k
+
+$$
+T(n)=\Theta(n^{\log_b a})
+$$
+
+### Case 2: a = b^k
+
+**a. If p > -1:**
+
+$$
+T(n)=\Theta(n^{\log_b a}\log^{p+1}n)
+$$
+
+**b. If p = -1:**
+
+$$
+T(n)=\Theta(n^{\log_b a}\log\log n)
+$$
+
+**c. If p < -1:**
+
+$$
+T(n)=\Theta(n^{\log_b a})
+$$
+
+### Case 3: a < b^k
+
+**a. If p ≥ 0:**
+
+$$
+T(n)=\Theta(n^k\log^p n)
+$$
+
+**b. If p < 0:**
+
+$$
+T(n)=O(n^k)
+$$
 
 ### Example: Merge Sort
 
@@ -695,24 +738,22 @@ $$
 
 - a = 2
 - b = 2
-- Additional work = O(n)
+- k = 1
+- p = 0
 
-Result:
+Since a = b^k, we apply Case 2(a).
 
 $$
-T(n)=\Theta(n\log n)
+\boxed{T(n)=\Theta(n\log n)}
 $$
 
-### Main Cases
+### Quick Revision
 
-For the standard form where f(n) = Θ(nᵏ):
-
-| Condition | Time Complexity |
+| Condition | Result |
 |---|---|
-| a > bᵏ | Θ(n^(log_b a)) |
-| a = bᵏ | Θ(nᵏ log n) |
-| a < bᵏ | Θ(nᵏ) |
-
-The book also discusses an extended version involving logarithmic factors.
-
-**Note:** The complete extended theorem formulas are missing from the provided text.
+| a > b^k | Θ(n^(log_b a)) |
+| a = b^k, p > -1 | Θ(n^(log_b a) log^(p+1) n) |
+| a = b^k, p = -1 | Θ(n^(log_b a) log log n) |
+| a = b^k, p < -1 | Θ(n^(log_b a)) |
+| a < b^k, p ≥ 0 | Θ(n^k log^p n) |
+| a < b^k, p < 0 | O(n^k) |
