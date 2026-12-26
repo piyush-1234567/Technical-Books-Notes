@@ -421,3 +421,50 @@ $$
 | Bound | Upper bound | Lower bound |
 | Inequality | f(n) ≤ c·g(n) | f(n) ≥ c·g(n) |
 | Objective | Tightest upper bound | Tightest lower bound |
+
+## 1.16 Theta (Θ) Notation – Tight Bound
+
+Theta notation represents the **asymptotically tight bound** of a function.
+
+When Big-O and Omega have the same order of growth, we can use Theta notation.
+
+### Definition
+
+A function f(n) = Θ(g(n)) if there exist positive constants c₁, c₂ and n₀ such that:
+
+$$
+0 \leq c_1g(n) \leq f(n) \leq c_2g(n)
+$$
+
+For every n ≥ n₀.
+
+### Example
+
+Given:
+
+$$
+f(n)=10n+n
+$$
+
+$$
+f(n)=11n
+$$
+
+- Upper bound: O(n)
+- Lower bound: Ω(n)
+- Tight bound: Θ(n)
+
+### Key Takeaways
+
+- Theta provides both upper and lower bounds.
+- Both bounds must have the same order of growth.
+- Constant factors and lower-order terms are ignored.
+- Theta does not specifically represent average-case complexity.
+
+### Comparison
+
+| Notation | Meaning | Bound |
+|----------|---------|-------|
+| O | Big-O | Upper |
+| Ω | Omega | Lower |
+| Θ | Theta | Tight |
