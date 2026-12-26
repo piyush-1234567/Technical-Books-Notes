@@ -362,6 +362,7 @@ $$
 - **Big-O:** Asymptotic upper bound.
 - **Threshold (n₀):** Input size beyond which the bound holds.
 ```
+
 ## 1.15 Omega (Ω) Notation – Lower Bound
 
 Omega notation represents the **asymptotic lower bound** of a function.
