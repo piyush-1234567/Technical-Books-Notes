@@ -362,3 +362,61 @@ $$
 - **Big-O:** Asymptotic upper bound.
 - **Threshold (n₀):** Input size beyond which the bound holds.
 ```
+## 1.15 Omega (Ω) Notation – Lower Bound
+
+Omega notation represents the **asymptotic lower bound** of a function.
+
+It describes the minimum rate of growth of an algorithm's running time for sufficiently large input sizes.
+
+### Definition
+
+A function f(n) is Ω(g(n)) if there exist positive constants c and n₀ such that:
+
+$$
+0 \leq c \cdot g(n) \leq f(n)
+$$
+
+For every n ≥ n₀.
+
+### Example
+
+Given:
+
+$$
+f(n)=100n^2+10n+50
+$$
+
+The highest-degree term is n².
+
+Choose c = 100.
+
+$$
+100n^2 \leq 100n^2+10n+50
+$$
+
+The inequality holds for every n ≥ 1.
+
+### Final Answer
+
+$$
+\boxed{f(n)=\Omega(n^2)}
+$$
+
+- c = 100
+- n₀ = 1
+
+### Key Takeaways
+
+- Omega notation represents the lower bound.
+- Identify the dominant term.
+- Choose a suitable positive constant c.
+- Find n₀ such that the inequality holds for every n ≥ n₀.
+- Different combinations of c and n₀ can be valid.
+
+### Big-O vs. Omega
+
+| Property | Big-O (O) | Omega (Ω) |
+|----------|-----------|-----------|
+| Bound | Upper bound | Lower bound |
+| Inequality | f(n) ≤ c·g(n) | f(n) ≥ c·g(n) |
+| Objective | Tightest upper bound | Tightest lower bound |
