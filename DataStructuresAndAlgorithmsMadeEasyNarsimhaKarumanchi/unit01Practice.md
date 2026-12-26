@@ -461,3 +461,210 @@ $$
 - The inequality must hold for every n ≥ n₀.
 - To disprove Omega, show that no valid constants exist.
 - Lower-order terms and constant factors do not change asymptotic growth.
+# Theta (Θ) Notation – Solved Examples
+
+## Definition
+
+Theta notation represents the asymptotically tight bound of a function.
+
+For f(n) = Θ(g(n)), there must exist positive constants c₁, c₂ and n₀ such that:
+
+$$
+0 \leq c_1g(n) \leq f(n) \leq c_2g(n)
+$$
+
+For every n ≥ n₀.
+
+---
+
+## Example 1
+
+**Find the Theta bound for:**
+
+$$
+f(n)=\frac{n^2}{2}-\frac{n}{2}
+$$
+
+### Solution
+
+Choose g(n) = n².
+
+$$
+\frac{n^2}{5}\leq\frac{n^2}{2}-\frac{n}{2}\leq n^2
+$$
+
+The inequality holds for every n ≥ 2.
+
+Therefore:
+
+$$
+\boxed{f(n)=\Theta(n^2)}
+$$
+
+- c₁ = 1/5
+- c₂ = 1
+- n₀ = 2
+
+---
+
+## Example 2
+
+**Prove that:**
+
+$$
+n\notin\Theta(n^2)
+$$
+
+### Solution
+
+Assume:
+
+$$
+n=\Theta(n^2)
+$$
+
+According to the definition:
+
+$$
+c_1n^2\leq n\leq c_2n^2
+$$
+
+Consider the lower bound:
+
+$$
+c_1n^2\leq n
+$$
+
+Dividing both sides by n:
+
+$$
+c_1n\leq1
+$$
+
+$$
+n\leq\frac{1}{c_1}
+$$
+
+### Contradiction
+
+Since c₁ is a positive constant, n cannot remain less than or equal to a fixed constant for all sufficiently large n.
+
+Therefore:
+
+$$
+\boxed{n\notin\Theta(n^2)}
+$$
+
+---
+
+## Example 3
+
+**Prove that:**
+
+$$
+6n^3\notin\Theta(n^2)
+$$
+
+### Solution
+
+Assume:
+
+$$
+6n^3=\Theta(n^2)
+$$
+
+According to the definition:
+
+$$
+c_1n^2\leq6n^3\leq c_2n^2
+$$
+
+Consider the upper bound:
+
+$$
+6n^3\leq c_2n^2
+$$
+
+Dividing both sides by n²:
+
+$$
+6n\leq c_2
+$$
+
+$$
+n\leq\frac{c_2}{6}
+$$
+
+### Contradiction
+
+Since c₂ is a constant, this inequality cannot hold for all sufficiently large n.
+
+Therefore:
+
+$$
+\boxed{6n^3\notin\Theta(n^2)}
+$$
+
+---
+
+## Example 4
+
+**Prove that:**
+
+$$
+n\notin\Theta(\log n)
+$$
+
+### Solution
+
+Assume:
+
+$$
+n=\Theta(\log n)
+$$
+
+According to the definition:
+
+$$
+c_1\log n\leq n\leq c_2\log n
+$$
+
+Consider the upper bound:
+
+$$
+n\leq c_2\log n
+$$
+
+Rearranging:
+
+$$
+c_2\geq\frac{n}{\log n}
+$$
+
+### Contradiction
+
+As n increases, n/log n grows without bound.
+
+Therefore, no fixed positive constant c₂ can satisfy the inequality for all sufficiently large n.
+
+$$
+\boxed{n\notin\Theta(\log n)}
+$$
+
+---
+
+## Summary
+
+| Example | Function | Theta Bound |
+|---------|----------|-------------|
+| 1 | n²/2 − n/2 | Θ(n²) |
+| 2 | n | Not Θ(n²) |
+| 3 | 6n³ | Not Θ(n²) |
+| 4 | n | Not Θ(log n) |
+
+## Key Takeaways
+
+- Theta represents both upper and lower bounds.
+- Both bounds must hold for every n ≥ n₀.
+- If either bound fails, the function is not Theta of that growth rate.
+- Constant multipliers do not affect asymptotic growth.
