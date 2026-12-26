@@ -757,3 +757,125 @@ $$
 | a = b^k, p < -1 | Θ(n^(log_b a)) |
 | a < b^k, p ≥ 0 | Θ(n^k log^p n) |
 | a < b^k, p < 0 | O(n^k) |
+
+
+## 1.21 Commonly Used Logarithms and Summations
+
+### 1. Logarithms
+
+**Important properties:**
+
+$$
+\log(x^y)=y\log x
+$$
+
+$$
+\log(xy)=\log x+\log y
+$$
+
+$$
+\log\left(\frac{x}{y}\right)=\log x-\log y
+$$
+
+$$
+\log\log n=\log(\log n)
+$$
+
+$$
+\log^k n=(\log n)^k
+$$
+
+$$
+a^{\log_b x}=x^{\log_b a}
+$$
+
+**Change of base:**
+
+$$
+\log_b x=\frac{\log_a x}{\log_a b}
+$$
+
+---
+
+### 2. Arithmetic Series
+
+$$
+\sum_{k=1}^{n}k=1+2+3+\cdots+n
+$$
+
+$$
+=\frac{n(n+1)}{2}
+$$
+
+**Time complexity:** Θ(n²)
+
+---
+
+### 3. Geometric Series
+
+$$
+\sum_{k=0}^{n}x^k=1+x+x^2+\cdots+x^n
+$$
+
+$$
+=\frac{x^{n+1}-1}{x-1},\quad x\neq1
+$$
+
+For x = 1:
+
+$$
+\sum_{k=0}^{n}1=n+1
+$$
+
+---
+
+### 4. Harmonic Series
+
+$$
+\sum_{k=1}^{n}\frac{1}{k}
+=1+\frac12+\frac13+\cdots+\frac1n
+$$
+
+$$
+\approx\log n
+$$
+
+**Time complexity:** Θ(log n)
+
+---
+
+### 5. Other Important Formulae
+
+**Logarithmic summation:**
+
+$$
+\sum_{k=1}^{n}\log k\approx n\log n
+$$
+
+**Time complexity:** Θ(n log n)
+
+**Power summation:**
+
+$$
+\sum_{k=1}^{n}k^p=1^p+2^p+\cdots+n^p
+$$
+
+$$
+\approx\frac{n^{p+1}}{p+1},\quad p\geq0
+$$
+
+**Time complexity:** Θ(n^(p+1)) for fixed p ≥ 0.
+
+---
+
+### Quick Revision
+
+| Summation | Growth Rate |
+|-----------|-------------|
+| Σ 1 | Θ(n) |
+| Σ k | Θ(n²) |
+| Σ k² | Θ(n³) |
+| Σ k³ | Θ(n⁴) |
+| Σ 1/k | Θ(log n) |
+| Σ log k | Θ(n log n) |
+| Σ kᵖ (p ≥ 0) | Θ(nᵖ⁺¹) |
