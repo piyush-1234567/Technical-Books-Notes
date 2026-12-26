@@ -32,6 +32,7 @@ The dataset is based on the 1990 California census.
 **Objective:** Predict the median housing price of a district using its features.
 
 **Features:**
+
 - Longitude
 - Latitude
 - Population
@@ -66,6 +67,7 @@ Before building a Machine Learning model, understand the business objective.
 Housing prices are manually estimated by experts using complex rules.
 
 **Problems:**
+
 - Costly
 - Time-consuming
 - Inaccurate estimates
@@ -105,17 +107,33 @@ Downstream System
 
 Measures prediction error while penalizing larger errors more heavily.
 
-\[
-RMSE = \sqrt{\frac{1}{m}\sum_{i=1}^{m}(\hat{y}_i-y_i)^2}
-\]
+$$
+RMSE(X,h)=\sqrt{\frac{1}{m}\sum_{i=1}^{m}
+\left(h(x^{(i)})-y^{(i)}\right)^2}
+$$
+
+Alternatively:
+
+$$
+RMSE=\sqrt{\frac{1}{m}\sum_{i=1}^{m}
+(\hat{y}_i-y_i)^2}
+$$
 
 ### Mean Absolute Error (MAE)
 
 Measures the average absolute difference between predicted and actual values.
 
-\[
-MAE = \frac{1}{m}\sum_{i=1}^{m}|\hat{y}_i-y_i|
-\]
+$$
+MAE(X,h)=\frac{1}{m}\sum_{i=1}^{m}
+\left|h(x^{(i)})-y^{(i)}\right|
+$$
+
+Alternatively:
+
+$$
+MAE=\frac{1}{m}\sum_{i=1}^{m}
+|\hat{y}_i-y_i|
+$$
 
 ### RMSE vs MAE
 
@@ -130,29 +148,57 @@ MAE = \frac{1}{m}\sum_{i=1}^{m}|\hat{y}_i-y_i|
 
 | Symbol | Meaning |
 |---|---|
-| \(m\) | Number of instances |
-| \(x^{(i)}\) | Feature vector of the ith instance |
-| \(y^{(i)}\) | Actual target value |
-| \(\hat{y}^{(i)}\) | Predicted value |
-| \(X\) | Feature matrix |
-| \(h\) | Hypothesis or prediction function |
+| $m$ | Number of instances |
+| $x^{(i)}$ | Feature vector of the ith instance |
+| $y^{(i)}$ | Actual target value |
+| $\hat{y}^{(i)}$ | Predicted value |
+| $X$ | Feature matrix |
+| $h$ | Hypothesis or prediction function |
 
 ### Prediction Function
 
-\[
+$$
 \hat{y}=h(x)
-\]
+$$
+
+For the ith instance:
+
+$$
+\hat{y}^{(i)}=h(x^{(i)})
+$$
 
 ## 7. Vector Norms
 
 | Norm | Description |
 |---|---|
-| L0 | Number of non-zero elements |
-| L1 | Manhattan norm |
-| L2 | Euclidean norm |
-| L∞ | Maximum absolute value |
+| $L_0$ | Number of non-zero elements |
+| $L_1$ | Manhattan norm |
+| $L_2$ | Euclidean norm |
+| $L_\infty$ | Maximum absolute value |
 
-Higher-order norms give greater importance to large values.
+### L0 Norm
+
+Counts the number of non-zero elements.
+
+### L1 Norm
+
+$$
+\|x\|_1=\sum_{i=1}^{n}|x_i|
+$$
+
+### L2 Norm
+
+$$
+\|x\|_2=\sqrt{\sum_{i=1}^{n}x_i^2}
+$$
+
+### L-Infinity Norm
+
+$$
+\|x\|_\infty=\max_i|x_i|
+$$
+
+Higher-order norms give greater importance to large absolute values.
 
 ## 8. Check the Assumptions
 
@@ -172,8 +218,8 @@ Then classification may be more appropriate than regression.
 
 ```bash
 export ML_PATH="$HOME/ml"
-mkdir -p $ML_PATH
-cd $ML_PATH
+mkdir -p "$ML_PATH"
+cd "$ML_PATH"
 ```
 
 ### Create an Isolated Environment
@@ -210,4 +256,3 @@ jupyter notebook
 **Book:** Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow
 
 **Chapter:** 02 – End-to-End Machine Learning Project
-
