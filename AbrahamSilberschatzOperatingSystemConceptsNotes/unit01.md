@@ -624,3 +624,14 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Connectivity:** Wi-Fi and cellular networks provide online access.
 - **Limitations:** Lower processing power, memory, storage, and battery capacity compared to PCs.
 - **Operating Systems:** Android and iOS.
+
+## 1.10.3 Client–Server Computing
+
+- **Client:** Sends requests to a server over a network.
+- **Server:** Processes requests and returns results.
+
+### Types of Servers
+- **Compute Server:** Performs requested operations (e.g., database queries).
+- **File Server:** Allows clients to create, read, update, and delete files.
+
+**Workflow:** Client → Request → Server → Response → Client
