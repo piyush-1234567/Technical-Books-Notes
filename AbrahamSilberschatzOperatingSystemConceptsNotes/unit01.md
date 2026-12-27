@@ -635,3 +635,11 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **File Server:** Allows clients to create, read, update, and delete files.
 
 **Workflow:** Client → Request → Server → Response → Client
+
+## 1.10.4 Peer-to-Peer Computing
+
+- **P2P:** Each peer can act as both a client and a server.
+- **Advantage:** Distributes workload and reduces server bottlenecks.
+- **Centralized Discovery:** A central server maintains a service index (e.g., Napster).
+- **Decentralized Discovery:** Peers discover services through network requests (e.g., Gnutella).
+- **Hybrid P2P:** Combines centralized and decentralized communication (e.g., Skype).
