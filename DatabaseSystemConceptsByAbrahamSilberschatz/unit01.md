@@ -274,3 +274,29 @@ Both tables can be related through the Department attribute.
 - Concurrency control prevents conflicting updates.
 - Relational databases organize data into tables.
 - Data models define how data and relationships are represented.
+
+# 1.3.3 Data Abstraction
+
+Data abstraction hides complex database implementation details from users.
+
+## Three Levels of Abstraction
+
+- **Physical Level (How):** Describes how data is stored using files, records, bytes and indexes.
+- **Logical Level (What):** Describes what data is stored and the relationships among data.
+- **View Level (Part):** Displays only the required portion of the database, simplifying access and improving security.
+
+## Abstraction Hierarchy
+
+- View Level (Highest)
+- Logical Level
+- Physical Level (Lowest)
+
+## Physical Data Independence
+
+The ability to change physical storage structures without affecting the logical schema.
+
+## Example
+
+- **Physical:** Records stored as bytes on disk.
+- **Logical:** Instructor table containing ID, Name, Department and Salary.
+- **View:** Clerk can access student information but not instructor salaries.
