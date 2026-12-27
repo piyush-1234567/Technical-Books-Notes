@@ -332,3 +332,46 @@ The ability to change physical storage structures without affecting the logical 
 - **Referential Integrity:** Ensures valid references between tables using foreign keys.
 - **Authorization:** Controls user permissions (SELECT, INSERT, UPDATE, DELETE).
 - **Data Dictionary:** Stores metadata (data about data), including schemas and constraints.
+
+# 1.4.2 The SQL Data-Definition Language
+
+- SQL DDL defines tables, data types and integrity constraints.
+- **Primary Key:** Ensures unique identification of records.
+- **Foreign Key:** Ensures referential integrity between tables.
+
+```sql
+CREATE TABLE department (
+    dept_name CHAR(20) PRIMARY KEY,
+    building CHAR(15),
+    budget NUMERIC(12,2)
+);
+```
+
+# 1.4.3 Data-Manipulation Language (DML)
+
+DML allows users to retrieve, insert, update and delete data.
+
+- **Procedural DML:** Specifies what data is needed and how to retrieve it.
+- **Declarative DML:** Specifies what data is needed, not how to retrieve it.
+- **Query Language:** A subset of DML used for data retrieval.
+- **Query Processor:** Translates queries into physical-level operations.
+
+# 1.4.4 The SQL Data-Manipulation Language
+
+- SQL is a declarative (nonprocedural) language.
+- A query takes one or more tables as input and returns a single table.
+
+## Example: Single Table Query
+```sql
+SELECT name
+FROM instructor
+WHERE dept_name = 'History';
+```
+
+## Example: Multiple Table Query
+```sql
+SELECT instructor.ID, department.dept_name
+FROM instructor, department
+WHERE instructor.dept_name = department.dept_name
+AND department.budget > 95000;
+```
