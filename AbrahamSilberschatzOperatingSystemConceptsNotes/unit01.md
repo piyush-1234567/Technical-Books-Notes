@@ -553,3 +553,24 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - The last node points to `NULL`.
 
 `Data → Data → Data → NULL`
+
+## 1.9.1 Lists, Stacks, and Queues
+
+### Lists
+- **Array:** Direct access in O(1).
+- **Linked List:** Sequential access in O(n); supports easy insertion and deletion.
+- **Singly Linked List:** Points to the next node.
+- **Doubly Linked List:** Points to both previous and next nodes.
+- **Circular Linked List:** Last node points to the first node.
+
+### Stack (LIFO)
+- Last In, First Out.
+- **Push:** Insert an element.
+- **Pop:** Remove the top element.
+- **OS Use:** Function calls, local variables, and return addresses.
+
+### Queue (FIFO)
+- First In, First Out.
+- **Enqueue:** Insert an element.
+- **Dequeue:** Remove the front element.
+- **OS Use:** CPU scheduling and printer queues.
