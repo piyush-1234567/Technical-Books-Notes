@@ -589,3 +589,16 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Average lookup:** O(1).
 - **Hash Collision:** Different keys produce the same index.
 - **Collision Handling:** Store colliding elements in a linked list.
+
+## 1.9.4 Bitmaps
+
+- **Bitmap:** A sequence of bits representing the status of resources.
+- **0:** Available resource; **1:** Unavailable resource (or vice versa).
+- **Advantage:** Space-efficient, using only one bit per resource.
+- **OS Use:** Tracks free and allocated disk blocks.
+
+### Linux Kernel Data Structures
+
+- **Linked List:** `linux/list.h`
+- **Queue (kfifo):** `kernel/kfifo.c`
+- **Red-Black Tree:** `linux/rbtree.h`
