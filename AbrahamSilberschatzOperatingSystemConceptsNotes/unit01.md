@@ -385,3 +385,30 @@ Computer systems are classified based on the number of general-purpose processor
 - **Protection:** Prevents unauthorized resource access.
 - **Synchronization and Communication:** Coordinates concurrent processes.
 - **Deadlock Handling:** Manages situations where processes wait indefinitely for each other.
+
+## 1.4.2 Dual-Mode and Multimode Operation
+
+- **User Mode (1):** Executes user applications with restricted privileges.
+- **Kernel Mode (0):** Executes OS code with full hardware access.
+- **Mode Bit:** Indicates the current execution mode.
+- **Privileged Instructions:** Instructions executable only in kernel mode (I/O control, timer and interrupt management).
+- **System Call:** Allows user programs to request OS services.
+- **Trap:** Transfers control to the kernel when an exception or system call occurs.
+- **Multimode Operation:** Supports additional privilege levels, such as protection rings and virtualization modes.
+
+### Mode Transition
+
+`User Mode → System Call/Interrupt/Trap → Kernel Mode → User Mode`
+
+### System Call Execution
+
+1. User program requests an OS service.
+2. Hardware switches to kernel mode.
+3. Kernel validates parameters and executes the request.
+4. Control returns to user mode.
+
+### Importance
+
+- Protects the operating system and user processes.
+- Prevents unauthorized hardware and memory access.
+- Ensures safe and controlled resource management.
