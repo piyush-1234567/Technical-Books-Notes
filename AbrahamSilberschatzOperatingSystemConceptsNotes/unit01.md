@@ -662,3 +662,10 @@ The OS manages CPU time, memory, storage, and I/O devices.
 ### Cloud Management
 - Manages virtual machines and allocates resources.
 - Uses firewalls and load balancers to protect and distribute traffic.
+## 1.10.6 Real-Time Embedded Systems
+
+- **Embedded Systems:** Dedicated computers designed for specific tasks, often with limited user interfaces.
+- **Real-Time Systems:** Must produce correct results within fixed deadlines.
+- **RTOS:** Manages time-critical tasks to meet deadlines.
+- **Implementation:** Embedded systems may use a general-purpose OS, a specialized OS, or no OS.
+- **Examples:** Industrial robots, medical imaging systems, and automobile engine controllers.
