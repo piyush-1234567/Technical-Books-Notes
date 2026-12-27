@@ -224,3 +224,20 @@ Fetch → Decode → Execute → Store
 ### Key Takeaway
 
 Storage hierarchy balances speed, capacity, cost, and volatility.
+
+## 1.2.3 I/O Structure
+
+- The operating system manages I/O devices to improve system reliability and performance.
+- Interrupt-driven I/O is efficient for small data transfers but creates high CPU overhead for bulk transfers.
+
+### Direct Memory Access (DMA)
+
+- DMA transfers entire blocks of data directly between an I/O device and main memory without continuous CPU intervention.
+- The CPU initializes buffers, pointers, and counters before the transfer.
+- Only one interrupt is generated per block instead of per byte.
+- The CPU can perform other tasks while the transfer is in progress.
+
+### Bus and Switch Architecture
+
+- **Bus Architecture:** Components share a common communication bus.
+- **Switch Architecture:** Multiple components communicate simultaneously, reducing contention and improving DMA performance.
