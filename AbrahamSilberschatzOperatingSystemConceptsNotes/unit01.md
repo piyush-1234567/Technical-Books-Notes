@@ -616,3 +616,11 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Time-Sharing:** CPU scheduling divides processing time among multiple processes.
 - **Firewalls:** Control network traffic to protect systems.
 - Modern systems use time-sharing to execute multiple applications concurrently.
+
+## 1.10.2 Mobile Computing
+
+- **Mobile Computing:** Computing using portable, lightweight devices like smartphones and tablets.
+- **Sensors:** GPS, accelerometers, and gyroscopes enable navigation, motion detection, and augmented reality.
+- **Connectivity:** Wi-Fi and cellular networks provide online access.
+- **Limitations:** Lower processing power, memory, storage, and battery capacity compared to PCs.
+- **Operating Systems:** Android and iOS.
