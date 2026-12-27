@@ -712,3 +712,35 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Distributions** differ in applications, hardware support, and purpose.
 - **Live OS:** Runs without installation using external media.
 - Linux can also run inside virtual machines using VirtualBox or QEMU.
+## 1.11.4 BSD UNIX
+- **1978:** Developed from AT&T UNIX at Berkeley.
+- **1994:** 4.4BSD-lite released as open source.
+- Distributions: FreeBSD, NetBSD, OpenBSD, DragonFlyBSD.
+- Version control systems (Git, SVN) track changes and file history.
+- macOS includes the open-source Darwin kernel.
+
+## 1.11.5 Solaris
+- Commercial UNIX-based OS developed by Sun Microsystems.
+- **2005:** OpenSolaris was released.
+- **Illumos:** Extended the OpenSolaris codebase.
+
+## 1.11.6 Open-Source Systems as Learning Tools
+- Helps students understand, modify, and test OS source code.
+- Encourages debugging and collaborative development.
+- Virtualization allows testing different operating systems without dedicated hardware.
+- Promotes innovation and knowledge sharing.
+
+## 1.12 Chapter Summary
+- **OS:** Manages hardware and provides an execution environment.
+- **Interrupt:** Signals the CPU that an event requires attention.
+- **Memory:** Manages allocation and deallocation of RAM.
+- **Storage Hierarchy:** Organizes storage by speed and cost.
+- **Multiprogramming:** Keeps multiple jobs in memory.
+- **Multitasking:** Rapidly switches between processes.
+- **Modes:** User mode and kernel mode.
+- **Process Management:** Handles process creation, synchronization, and communication.
+- **File Management:** Organizes files, directories, and storage.
+- **Protection:** Controls access to system resources.
+- **Virtualization:** Creates multiple execution environments on one machine.
+- **Data Structures:** Lists, stacks, queues, trees, and maps.
+- **Computing Environments:** Traditional, mobile, client-server, P2P, cloud, and embedded.
