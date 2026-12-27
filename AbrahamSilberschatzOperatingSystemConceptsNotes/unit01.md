@@ -513,3 +513,33 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - CPU timer
 - File access permissions
 - Restricted hardware access
+## 1.7 Virtualization
+
+- **Virtualization:** Abstracts physical hardware into multiple independent virtual machines (VMs).
+- Each VM runs its own operating system and applications.
+- **Host OS:** Operating system managing the physical computer.
+- **Guest OS:** Operating system running inside a VM.
+- **VMM (Hypervisor):** Manages VMs, allocates resources, and isolates guests.
+
+### Virtualization vs Emulation
+
+| Virtualization | Emulation |
+|---|---|
+| Uses the same CPU architecture | Can simulate a different CPU architecture |
+| Near-native performance | Generally slower |
+| Example: VMware | Example: Rosetta |
+
+### Advantages
+
+- Runs multiple operating systems simultaneously.
+- Improves hardware utilization.
+- Provides isolation between VMs.
+- Simplifies development and testing.
+- Reduces infrastructure costs.
+
+### Applications
+
+- Cloud computing
+- Data centers
+- OS testing
+- Running different operating systems on one machine
