@@ -543,3 +543,13 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - Data centers
 - OS testing
 - Running different operating systems on one machine
+## 1.9 Kernel Data Structures
+
+- Data structures are used extensively in operating-system implementation.
+- They organize and manage kernel data efficiently.
+
+### Singly Linked List
+- Each node contains data and a pointer to the next node.
+- The last node points to `NULL`.
+
+`Data → Data → Data → NULL`
