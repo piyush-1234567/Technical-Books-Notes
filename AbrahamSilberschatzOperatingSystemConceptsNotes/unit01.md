@@ -313,3 +313,33 @@ Computer systems are classified based on the number of general-purpose processor
 - Resource contention
 - Load imbalance
 - Memory access latency
+
+
+## 1.3.3 Clustered Systems
+
+- A clustered system consists of multiple independent computers (nodes) connected through a network.
+- Nodes typically share storage and are loosely coupled.
+- Its primary purpose is high availability, reliability, and improved performance.
+
+### Types of Clustering
+
+- **Asymmetric Clustering:** One node runs applications while another remains in hot standby, ready to take over upon failure.
+- **Symmetric Clustering:** Multiple nodes run applications and monitor each other.
+- **Parallel Clustering:** Multiple nodes access shared data simultaneously.
+
+### Key Concepts
+
+- **High Availability:** Services continue even when a node fails.
+- **Graceful Degradation:** The system continues operating with reduced performance after hardware failure.
+- **Fault Tolerance:** The system continues operating despite component failure.
+- **Parallelization:** Dividing a task across multiple nodes and combining their results.
+- **Distributed Lock Manager (DLM):** Prevents conflicting operations on shared data.
+- **Storage Area Network (SAN):** Provides shared storage accessible by multiple nodes.
+
+### Advantages
+
+- High availability and reliability
+- Increased computational power
+- Fault tolerance
+- Better scalability
+- Automatic failover
