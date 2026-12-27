@@ -475,3 +475,18 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - Schedule disk I/O requests.
 - Partition and protect storage.
 - Manage tertiary storage or delegate it to applications.
+
+### 1.5.5 Cache Management
+
+- **Cache:** Fast, temporary storage that reduces data access time.
+- **Cache Hit:** Requested data is found in the cache.
+- **Cache Miss:** Data is fetched from slower storage and copied into the cache.
+- **Cache Replacement:** Determines which data to remove when the cache is full.
+- **Cache Coherence:** Keeps cached copies consistent across multiple processors.
+- **Replica Consistency:** Keeps copies of data synchronized across distributed systems.
+
+### Key Points
+
+- Hardware manages CPU caches; the OS typically manages disk-to-memory transfers.
+- The compiler manages register allocation.
+- Efficient caching improves system performance and reduces memory access latency.
