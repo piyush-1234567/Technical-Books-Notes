@@ -256,3 +256,40 @@ jupyter notebook
 **Book:** Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow
 
 **Chapter:** 02 – End-to-End Machine Learning Project
+
+# Get the Data – Machine Learning
+
+## 1. Download the Dataset
+- Download and extract `housing.tgz` using `urllib`, `tarfile`, and `os`.
+- Store the dataset in `datasets/housing/`.
+- Automate data fetching for repeatability.
+
+## 2. Load and Explore Data
+- `pd.read_csv()` → Loads CSV into a DataFrame.
+- `housing.head()` → Displays the first 5 rows.
+- `housing.info()` → Shows data types, rows, and non-null counts.
+- `housing.describe()` → Returns numerical statistics.
+- `value_counts()` → Counts categorical values.
+- `housing.hist(bins=50, figsize=(20,15))` → Visualizes numerical distributions.
+
+## 3. Dataset Statistics
+- **Rows:** 20,640
+- **Attributes:** 10
+- **Missing values:** 207 in `total_bedrooms`.
+- **Categorical feature:** `ocean_proximity`.
+- **Target:** `median_house_value`.
+
+## 4. Statistical Measures
+- **Mean:** Average value.
+- **Std:** Measures data dispersion.
+- **Min/Max:** Smallest and largest values.
+- **25% (Q1):** First quartile.
+- **50% (Q2):** Median.
+- **75% (Q3):** Third quartile.
+
+## 5. Key Observations
+- Some features and target values are capped.
+- Features have different scales → Feature scaling needed.
+- Right-skewed distributions may require transformation.
+- Missing values require handling.
+- Create a test set before further exploration.
