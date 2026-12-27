@@ -461,3 +461,17 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - Map files onto physical storage.
 - Manage file access permissions (read, write, append).
 - Back up files on nonvolatile storage.
+
+
+### 1.5.4 Mass-Storage Management
+
+- **Secondary Storage:** HDDs and SSDs store programs and data persistently.
+- **Tertiary Storage:** Tapes and optical discs are used for backups and long-term archiving.
+
+### OS Responsibilities
+
+- Mount and unmount storage devices.
+- Manage free space and storage allocation.
+- Schedule disk I/O requests.
+- Partition and protect storage.
+- Manage tertiary storage or delegate it to applications.
