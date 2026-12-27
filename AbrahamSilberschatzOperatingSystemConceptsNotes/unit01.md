@@ -602,3 +602,17 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Linked List:** `linux/list.h`
 - **Queue (kfifo):** `kernel/kfifo.c`
 - **Red-Black Tree:** `linux/rbtree.h`
+
+## 1.10 Computing Environments
+
+- Operating systems manage resources across different computing environments.
+
+### 1.10.1 Traditional Computing
+
+- **Traditional Computing:** Desktops, laptops, servers, and network-connected devices.
+- **Thin Clients:** Lightweight systems relying on remote servers for computing.
+- **Batch Systems:** Execute predefined jobs without user interaction.
+- **Interactive Systems:** Allow direct user interaction.
+- **Time-Sharing:** CPU scheduling divides processing time among multiple processes.
+- **Firewalls:** Control network traffic to protect systems.
+- Modern systems use time-sharing to execute multiple applications concurrently.
