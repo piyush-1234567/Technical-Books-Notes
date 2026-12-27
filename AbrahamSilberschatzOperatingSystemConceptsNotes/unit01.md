@@ -702,3 +702,13 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **FSF (1985):** Promotes free software development.
 - **Copyleft:** Ensures redistributed software preserves the original freedoms.
 - **GPL:** Requires corresponding source code availability and preserves licensing freedoms in redistributed versions.
+
+## 1.11.3 GNU/Linux
+
+- **1991:** Linus Torvalds released the Linux kernel.
+- **1992:** Linux was released under the GPL, becoming free software.
+- **GNU/Linux:** Combination of the Linux kernel and GNU tools.
+- **Distributions:** Ubuntu, Debian, Fedora, Red Hat, SUSE, and Slackware.
+- **Distributions** differ in applications, hardware support, and purpose.
+- **Live OS:** Runs without installation using external media.
+- Linux can also run inside virtual machines using VirtualBox or QEMU.
