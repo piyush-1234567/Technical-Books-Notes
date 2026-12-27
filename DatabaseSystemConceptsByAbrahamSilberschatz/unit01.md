@@ -318,3 +318,17 @@ The ability to change physical storage structures without affecting the logical 
 ## Analogy
 - Schema → Variable declaration and data type.
 - Instance → Current value of the variable.
+
+# 1.4 Database Languages
+
+- **DDL (Data Definition Language):** Defines database schemas and constraints.
+- **DML (Data Manipulation Language):** Retrieves and modifies data.
+- SQL combines both DDL and DML.
+
+## 1.4.1 Data Definition Language (DDL)
+
+- Defines database structure, storage methods and integrity constraints.
+- **Domain Constraints:** Restrict attribute values to valid data types or domains.
+- **Referential Integrity:** Ensures valid references between tables using foreign keys.
+- **Authorization:** Controls user permissions (SELECT, INSERT, UPDATE, DELETE).
+- **Data Dictionary:** Stores metadata (data about data), including schemas and constraints.
