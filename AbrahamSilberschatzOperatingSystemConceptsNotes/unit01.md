@@ -490,3 +490,26 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - Hardware manages CPU caches; the OS typically manages disk-to-memory transfers.
 - The compiler manages register allocation.
 - Efficient caching improves system performance and reduces memory access latency.
+
+### 1.5.6 I/O System Management
+
+- The OS hides hardware-specific details from users.
+- **Buffering:** Temporarily stores data during transfers.
+- **Caching:** Stores frequently accessed data for faster retrieval.
+- **Spooling:** Queues I/O jobs for later processing.
+- **Device Drivers:** Enable communication with specific hardware devices.
+
+## 1.6 Security and Protection
+
+- **Protection:** Controls authorized access to system resources.
+- **Security:** Defends the system against internal and external threats.
+- **User ID (UID):** Uniquely identifies a user.
+- **Group ID (GID):** Identifies a group of users for permission management.
+- **Privilege Escalation:** Grants additional permissions when required (e.g., UNIX `setuid`).
+
+### Protection Mechanisms
+
+- Memory isolation
+- CPU timer
+- File access permissions
+- Restricted hardware access
