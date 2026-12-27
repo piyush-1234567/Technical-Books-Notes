@@ -692,3 +692,13 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **1970s:** User groups exchanged source code, while companies began restricting access.
 - **1980s:** Proprietary software became the norm.
 - Companies distributed only binaries to protect their code and generate revenue.
+
+
+## 1.11.2 Free Operating Systems
+
+- **GNU (1984):** Richard Stallman's free UNIX-compatible OS.
+- **Free Software:** Freedom of use, not necessarily zero cost.
+- **Four Freedoms:** Run, study, modify, and redistribute software.
+- **FSF (1985):** Promotes free software development.
+- **Copyleft:** Ensures redistributed software preserves the original freedoms.
+- **GPL:** Requires corresponding source code availability and preserves licensing freedoms in redistributed versions.
