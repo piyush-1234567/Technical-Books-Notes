@@ -375,3 +375,11 @@ FROM instructor, department
 WHERE instructor.dept_name = department.dept_name
 AND department.budget > 95000;
 ```
+
+# 1.4.5 Database Access from Application Programs
+
+- SQL alone cannot handle all computations, user input/output or network communication.
+- **Host Language:** Languages like Python, Java and C++ execute SQL queries and handle additional operations.
+- **Database API:** Enables applications to send SQL statements and retrieve results.
+- **ODBC (Open Database Connectivity):** Database connectivity interface for C and other languages.
+- **JDBC (Java Database Connectivity):** Database connectivity interface for Java.
