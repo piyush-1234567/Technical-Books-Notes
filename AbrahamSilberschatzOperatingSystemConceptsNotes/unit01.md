@@ -669,3 +669,19 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **RTOS:** Manages time-critical tasks to meet deadlines.
 - **Implementation:** Embedded systems may use a general-purpose OS, a specialized OS, or no OS.
 - **Examples:** Industrial robots, medical imaging systems, and automobile engine controllers.
+
+## 1.11 Free and Open-Source Operating Systems
+
+- **Free Software:** Allows users to use, modify, and redistribute software freely.
+- **Open-Source Software:** Source code is available, but licensing freedoms may vary.
+- **Proprietary Software:** Source code is closed and controlled by its owner.
+- **GNU/Linux:** Popular open-source operating system.
+- **Windows:** Proprietary, closed-source OS.
+- **macOS:** Hybrid OS with an open-source Darwin kernel and proprietary components.
+
+### Advantages of Open-Source OS
+- Easier to study, modify, compile, and test.
+- Community-driven development and debugging.
+- Faster identification and fixing of bugs.
+- Greater transparency and potential security improvements.
+- Companies can generate revenue through support services and hardware.
