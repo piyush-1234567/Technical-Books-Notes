@@ -383,3 +383,20 @@ AND department.budget > 95000;
 - **Database API:** Enables applications to send SQL statements and retrieve results.
 - **ODBC (Open Database Connectivity):** Database connectivity interface for C and other languages.
 - **JDBC (Java Database Connectivity):** Database connectivity interface for Java.
+
+# 1.5 Database Design
+
+Database design involves defining schemas, relationships and data requirements.
+
+## Phases of Database Design
+
+1. **Requirement Analysis:** Identify user and business requirements.
+2. **Conceptual Design:** Define entities, attributes and relationships using ER models and normalization.
+3. **Logical Design:** Convert the conceptual schema into database-specific tables and constraints.
+4. **Physical Design:** Define file organization, indexes and storage structures.
+
+## Key Concepts
+
+- **ER Model:** Represents entities and their relationships.
+- **Normalization:** Reduces data redundancy and update anomalies.
+- **Functional Requirements:** Operations users perform, such as searching, inserting, updating and deleting data.
