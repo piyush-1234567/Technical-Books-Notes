@@ -412,3 +412,17 @@ Computer systems are classified based on the number of general-purpose processor
 - Protects the operating system and user processes.
 - Prevents unauthorized hardware and memory access.
 - Ensures safe and controlled resource management.
+
+## 1.4.3 Timer
+
+- A timer ensures that the OS maintains control over the CPU.
+- Prevents user programs from monopolizing the CPU through infinite loops.
+- The OS sets the timer before executing a user process.
+- When the timer expires, an interrupt transfers control to the OS.
+- Timer modification is a privileged operation.
+
+### Linux Timers
+
+- **HZ:** Number of timer ticks per second.
+- **Jiffies:** Number of timer ticks since boot.
+- Example: HZ = 250 means one tick every 4 ms.
