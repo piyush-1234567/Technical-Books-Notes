@@ -300,3 +300,21 @@ The ability to change physical storage structures without affecting the logical 
 - **Physical:** Records stored as bytes on disk.
 - **Logical:** Instructor table containing ID, Name, Department and Salary.
 - **View:** Clerk can access student information but not instructor salaries.
+# 1.3.4 Instances and Schemas
+
+- **Instance:** Actual data stored in the database at a particular moment.
+- **Schema:** Overall structure or design of the database.
+
+## Types of Schemas
+- **Physical Schema:** Describes how data is stored.
+- **Logical Schema:** Describes data, structure and relationships.
+- **View Schema:** Describes the portion of the database visible to users.
+
+## Key Concepts
+- **Physical Data Independence:** Changing the physical schema without affecting application programs.
+- **Schema Redundancy:** Unnecessary duplication of data that causes update anomalies.
+- Logical schema is most important for application developers.
+
+## Analogy
+- Schema → Variable declaration and data type.
+- Instance → Current value of the variable.
