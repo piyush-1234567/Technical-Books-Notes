@@ -643,3 +643,22 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Centralized Discovery:** A central server maintains a service index (e.g., Napster).
 - **Decentralized Discovery:** Peers discover services through network requests (e.g., Gnutella).
 - **Hybrid P2P:** Combines centralized and decentralized communication (e.g., Skype).
+
+## 1.10.5 Cloud Computing
+
+- **Cloud Computing:** Delivers computing, storage, and applications over the internet on a pay-per-use basis.
+- **Virtualization:** A key technology underlying cloud computing.
+
+### Cloud Deployment Models
+- **Public Cloud:** Available to general customers.
+- **Private Cloud:** Dedicated to a single organization.
+- **Hybrid Cloud:** Combines public and private clouds.
+
+### Cloud Service Models
+- **SaaS:** Ready-to-use software over the internet.
+- **PaaS:** Platform for developing and deploying applications.
+- **IaaS:** Virtual servers, storage, and infrastructure.
+
+### Cloud Management
+- Manages virtual machines and allocates resources.
+- Uses firewalls and load balancers to protect and distribute traffic.
