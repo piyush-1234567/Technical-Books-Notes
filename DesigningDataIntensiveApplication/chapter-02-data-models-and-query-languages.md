@@ -267,3 +267,49 @@ Choose the data model based on application requirements. Graph databases are mor
 
 ### Key Takeaway
 Graph databases offer greater flexibility, easier querying, and adaptability compared to the network model.
+
+# Triple-Stores, SPARQL and Datalog
+
+## 1. Triple-Stores
+- Store data as **(Subject, Predicate, Object)**.
+- Example: `(Lucy, bornIn, Idaho)`
+- **Subject:** Entity (vertex).
+- **Predicate:** Relationship or property.
+- **Object:** Another entity or literal value.
+- Similar to the property graph model.
+
+## 2. RDF (Resource Description Framework)
+- Standard for representing and exchanging machine-readable data.
+- Uses URIs to uniquely identify entities and predicates.
+- **Turtle:** Human-readable RDF format.
+- **Semantic Web:** Vision of interconnected, machine-readable web data.
+
+## 3. SPARQL
+- Query language for RDF triple-stores.
+- Uses pattern matching similar to Cypher.
+- `?variable` represents a variable.
+- `*` represents zero or more relationship traversals.
+
+## 4. Datalog
+- Declarative, rule-based query language.
+- **Facts:** Stored information.
+- **Rules:** Derive new information from existing facts.
+- **Recursion:** Traverses relationships repeatedly.
+- Supports reusable rules for complex queries.
+
+## 5. Data Model Comparison
+
+| Model | Best suited for | Query Language |
+|---|---|---|
+| Relational | Structured data | SQL |
+| Document | Self-contained documents | MongoDB Query |
+| Property Graph | Complex relationships | Cypher |
+| Triple-Store | Semantic relationships | SPARQL |
+| Rule-Based | Logical inference | Datalog |
+
+## Key Takeaways
+- Document databases favor independent data.
+- Graph databases favor interconnected data.
+- Document and graph databases often use flexible schemas.
+- No single data model fits every application.
+- Choose the data model according to application requirements.
