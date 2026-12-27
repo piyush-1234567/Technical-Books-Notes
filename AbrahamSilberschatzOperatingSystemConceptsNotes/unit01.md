@@ -447,3 +447,17 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - Suspending and resuming processes.
 - Providing process synchronization.
 - Enabling interprocess communication (IPC).
+
+### 1.5.3 File-System Management
+
+- **File:** A collection of related information stored on secondary storage.
+- The OS provides a logical view of storage, hiding physical device details.
+- Files are organized into directories and protected through access permissions.
+
+### OS Responsibilities
+
+- Create and delete files and directories.
+- Provide operations to manipulate files and directories.
+- Map files onto physical storage.
+- Manage file access permissions (read, write, append).
+- Back up files on nonvolatile storage.
