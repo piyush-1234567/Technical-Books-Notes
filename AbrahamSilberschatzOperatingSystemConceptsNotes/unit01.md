@@ -426,3 +426,24 @@ Computer systems are classified based on the number of general-purpose processor
 - **HZ:** Number of timer ticks per second.
 - **Jiffies:** Number of timer ticks since boot.
 - Example: HZ = 250 means one tick every 4 ms.
+
+## 1.5 Resource Management
+
+The OS manages CPU time, memory, storage, and I/O devices.
+
+### 1.5.1 Process Management
+
+- **Program:** A passive entity stored on disk.
+- **Process:** An active instance of a program in execution.
+- **Single-threaded Process:** Has one program counter.
+- **Multithreaded Process:** Each thread has its own program counter.
+- Processes execute concurrently on a single core or in parallel across multiple cores.
+- The OS allocates resources to processes and reclaims reusable resources upon termination.
+
+### OS Responsibilities
+
+- Creating and terminating processes.
+- Scheduling processes and threads.
+- Suspending and resuming processes.
+- Providing process synchronization.
+- Enabling interprocess communication (IPC).
