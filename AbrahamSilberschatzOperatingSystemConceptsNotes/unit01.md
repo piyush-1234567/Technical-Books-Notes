@@ -369,3 +369,19 @@ Computer systems are classified based on the number of general-purpose processor
 | HDFS | Distributed data storage |
 | YARN | Resource management and task scheduling |
 | MapReduce | Parallel data processing |
+
+## 1.4.1 Multiprogramming and Multitasking
+
+- **Multiprogramming:** Keeps multiple processes in memory and switches to another when one waits for I/O, improving CPU utilization.
+- **Multitasking:** Switches between processes frequently to provide fast response times and interactive execution.
+- **Process:** A program in execution.
+
+### Key OS Responsibilities
+
+- **Memory Management:** Allocates and manages memory among processes.
+- **CPU Scheduling:** Selects the next process for execution.
+- **Virtual Memory:** Allows programs to execute without being entirely loaded into RAM.
+- **File and Storage Management:** Organizes files and manages secondary storage.
+- **Protection:** Prevents unauthorized resource access.
+- **Synchronization and Communication:** Coordinates concurrent processes.
+- **Deadlock Handling:** Manages situations where processes wait indefinitely for each other.
