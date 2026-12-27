@@ -685,3 +685,10 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - Faster identification and fixing of bugs.
 - Greater transparency and potential security improvements.
 - Companies can generate revenue through support services and hardware.
+
+## 1.11.1 History
+
+- **1950s:** Software was distributed with source code for sharing and modification.
+- **1970s:** User groups exchanged source code, while companies began restricting access.
+- **1980s:** Proprietary software became the norm.
+- Companies distributed only binaries to protect their code and generate revenue.
