@@ -241,3 +241,75 @@ Storage hierarchy balances speed, capacity, cost, and volatility.
 
 - **Bus Architecture:** Components share a common communication bus.
 - **Switch Architecture:** Multiple components communicate simultaneously, reducing contention and improving DMA performance.
+
+
+## 1.3 Computer-System Architecture
+
+Computer systems are classified based on the number of general-purpose processors.
+
+### 1.3.1 Single-Processor Systems
+
+- Contains one general-purpose CPU with a single processing core.
+- May contain special-purpose processors for devices like keyboards, disks, and graphics.
+- Special-purpose processors execute limited instructions and do not run general-purpose processes.
+- Their presence does not make the system a multiprocessor system.
+
+### 1.3.2 Multiprocessor Systems
+
+- Contains two or more processors or processing cores.
+- Increases throughput and enables parallel execution.
+- Processors share resources such as memory and peripheral devices.
+- Speedup is less than N with N processors due to synchronization overhead and resource contention.
+
+#### Symmetric Multiprocessing (SMP)
+
+- Each processor performs both operating-system and user-level tasks.
+- Each processor has its own registers and local cache.
+- All processors share physical memory.
+- Shared data structures help distribute workloads efficiently.
+
+#### Multicore Systems
+
+- Multiple processing cores are placed on a single chip.
+- Each core typically has its own registers and L1 cache.
+- Higher-level caches may be shared among cores.
+- Provides faster communication and lower power consumption.
+- An N-core processor appears as N CPUs to the operating system.
+
+#### Non-Uniform Memory Access (NUMA)
+
+- Each processor or group of processors has its own local memory.
+- All processors share a single physical address space.
+- Local memory access is faster than remote memory access.
+- Reduces bus contention and improves scalability.
+- The OS optimizes CPU scheduling and memory allocation to minimize latency.
+
+#### Blade Servers
+
+- Multiple independent processor boards are placed in a single chassis.
+- Each blade runs its own operating system.
+- A blade may itself contain multiple processors.
+
+### Key Terminologies
+
+| Term | Definition |
+|---|---|
+| CPU | Hardware responsible for executing instructions |
+| Processor | Physical chip containing one or more CPUs |
+| Core | Basic computational unit |
+| Multicore | Multiple cores on a single chip |
+| Multiprocessor | System containing multiple processors |
+
+### Advantages of Multiprocessor Systems
+
+- Increased throughput
+- Parallel execution
+- Resource sharing
+- Improved performance
+
+### Limitations
+
+- Synchronization overhead
+- Resource contention
+- Load imbalance
+- Memory access latency
