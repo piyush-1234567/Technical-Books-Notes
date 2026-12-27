@@ -574,3 +574,18 @@ The OS manages CPU time, memory, storage, and I/O devices.
 - **Enqueue:** Insert an element.
 - **Dequeue:** Remove the front element.
 - **OS Use:** CPU scheduling and printer queues.
+## 1.9.2 Trees
+
+- **Tree:** Organizes data hierarchically through parent–child relationships.
+- **Binary Tree:** Each node has at most two children.
+- **Binary Search Tree (BST):** Left subtree values ≤ root ≤ right subtree values.
+- **Search complexity:** O(n) worst case; O(log n) for balanced BSTs.
+- **OS Use:** Linux uses red-black trees for CPU scheduling.
+
+## 1.9.3 Hash Functions and Maps
+
+- **Hash Function:** Converts a key into a numeric table index.
+- **Hash Map:** Stores key-value pairs using hashing.
+- **Average lookup:** O(1).
+- **Hash Collision:** Different keys produce the same index.
+- **Collision Handling:** Store colliding elements in a linked list.
