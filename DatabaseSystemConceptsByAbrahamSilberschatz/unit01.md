@@ -467,3 +467,23 @@ A transaction is a collection of operations performing a single logical unit of 
 - Defines schemas, storage structures and indexes.
 - Manages permissions and schema modifications.
 - Performs backups, monitors performance and manages disk space.
+
+
+# 1.9 History of Database Systems
+
+- **1900s:** Punched cards for data processing.
+- **1950s–60s:** Magnetic tapes with sequential access.
+- **1960s–70s:** Hard disks, hierarchical and network models.
+- **1970:** Edgar Codd introduced the relational model.
+- **1980s:** Relational databases became dominant.
+- **1990s:** Web databases, parallel processing and high availability.
+- **2000s:** NoSQL, graph databases, XML, JSON and column-stores.
+- **2010s:** Cloud databases, SaaS, scalability and stronger consistency.
+
+## Key Concepts
+- **NoSQL:** Non-relational data management systems.
+- **Eventual Consistency:** Distributed replicas eventually converge if updates stop.
+- **Column-store:** Stores data by columns for efficient analytics.
+- **SaaS:** Software hosted and maintained by a service provider.
+- **Data Mining:** Discovering patterns and knowledge from large datasets.
+```` DIL0
