@@ -343,3 +343,29 @@ Computer systems are classified based on the number of general-purpose processor
 - Fault tolerance
 - Better scalability
 - Automatic failover
+
+
+## 1.4 Operating-System Operations
+
+- The OS provides an environment for program execution and manages system resources.
+- **Bootstrap Program:** Initializes hardware, loads the kernel into memory, and starts its execution.
+- **Kernel:** Provides essential operating-system services.
+- **Daemons:** Background system programs that provide services (e.g., systemd in Linux).
+- **Interrupt:** Signals an event requiring CPU attention.
+- **Trap (Exception):** Software-generated interrupt caused by an error or system call.
+- **System Call:** A program's request for an OS service.
+
+### Boot Process
+
+`Power On → Bootstrap → Kernel Loading → Daemon Initialization → System Ready`
+
+### Hadoop
+
+- Open-source framework for distributed processing of big data.
+- Supports parallel computation, scalability, and fault tolerance.
+
+| Component | Purpose |
+|---|---|
+| HDFS | Distributed data storage |
+| YARN | Resource management and task scheduling |
+| MapReduce | Parallel data processing |
