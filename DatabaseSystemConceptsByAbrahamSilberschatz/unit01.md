@@ -412,3 +412,58 @@ A database engine consists of three major components:
 ## Parallel Processing
 
 Modern database engines use parallel storage and query processing to efficiently handle large amounts of data.
+
+# 1.6.1 Storage Manager
+
+- Acts as an interface between stored data and application programs.
+- Translates DML statements into low-level file-system commands.
+
+## Components
+- **Authorization & Integrity Manager:** Checks permissions and constraints.
+- **Transaction Manager:** Maintains consistency during failures and concurrent transactions.
+- **File Manager:** Manages disk space and storage structures.
+- **Buffer Manager:** Transfers and caches data between disk and RAM.
+
+## Storage Structures
+- **Data Files:** Store actual data.
+- **Data Dictionary:** Stores metadata.
+- **Indexes:** Enable faster data retrieval.
+
+# 1.6.2 Query Processor
+
+- **DDL Interpreter:** Stores schema definitions in the data dictionary.
+- **DML Compiler:** Converts queries into execution plans and selects an efficient plan.
+- **Query Evaluation Engine:** Executes the generated instructions.
+
+# 1.6.3 Transaction Management
+
+A transaction is a collection of operations performing a single logical unit of work.
+
+- **Atomicity:** All operations execute or none do.
+- **Consistency:** Preserves database integrity.
+- **Durability:** Committed changes survive failures.
+- **Recovery Manager:** Restores the database after failures.
+- **Concurrency-Control Manager:** Prevents conflicts between concurrent transactions.
+
+# 1.7 Database and Application Architecture
+
+- **Centralized:** Database runs on a single server.
+- **Parallel:** Multiple processors or machines process data efficiently.
+- **Distributed:** Data and processing are spread across multiple locations.
+
+## Application Architectures
+- **Two-tier:** Client ↔ Database Server.
+- **Three-tier:** Client ↔ Application Server ↔ Database Server.
+- Three-tier architecture improves security and performance.
+
+# 1.8 Database Users and Administrators
+
+## Types of Users
+- **Naive Users:** Interact through predefined interfaces.
+- **Application Programmers:** Develop database applications.
+- **Sophisticated Users:** Access databases using queries and analytical tools.
+
+## Database Administrator (DBA)
+- Defines schemas, storage structures and indexes.
+- Manages permissions and schema modifications.
+- Performs backups, monitors performance and manages disk space.
