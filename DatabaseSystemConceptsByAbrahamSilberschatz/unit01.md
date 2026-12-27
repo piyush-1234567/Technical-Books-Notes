@@ -400,3 +400,15 @@ Database design involves defining schemas, relationships and data requirements.
 - **ER Model:** Represents entities and their relationships.
 - **Normalization:** Reduces data redundancy and update anomalies.
 - **Functional Requirements:** Operations users perform, such as searching, inserting, updating and deleting data.
+
+# 1.6 Database Engine
+
+A database engine consists of three major components:
+
+- **Storage Manager:** Manages data storage and retrieval, minimizing disk I/O.
+- **Query Processor:** Converts SQL queries into efficient physical-level operations.
+- **Transaction Manager:** Ensures transactions execute completely or not at all, handling concurrency and failures.
+
+## Parallel Processing
+
+Modern database engines use parallel storage and query processing to efficiently handle large amounts of data.
